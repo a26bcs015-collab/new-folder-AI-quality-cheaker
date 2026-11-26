@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Prompt Quality Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">✦ PromptCheck</div>
+    <span class="header-tag">AI Prompt Analyzer</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">PROMPT ENGINEERING TOOL</span>
+      <h1>Make your prompts <span>better.</span></h1>
+      <p>Check your AI prompts, discover missing elements, and learn how to write smarter prompts.</p>
+    </section>
+
+    <section class="checker">
+
+      <!-- Left side: Prompt input -->
+      <div class="input-card">
+        <div class="card-heading">
+          <h2>✍️ Your Prompt</h2>
+          <span class="step">STEP 01</span>
+        </div>
+
+        <label for="promptInput">Enter or paste your prompt below</label>
+
+        <textarea id="promptInput"
+          placeholder="Example: Act as a friendly teacher. Explain cloud computing to a beginner using simple English..."></textarea>
+
+        <div class="input-footer">
+          <span id="wordCount">0 words</span>
+          <span>Be clear and specific</span>
+        </div>
+
+        <p id="errorMessage" class="error-message"></p>
+
+        <div class="button-group">
+          <button id="checkBtn" class="btn-primary">🔍 Check Prompt</button>
+          <button id="sampleBtn" class="btn-secondary">✦ Sample Prompt</button>
+          <button id="clearBtn" class="btn-clear">↻ Clear</button>
+        </div>
+
+        <div class="mini-tip">
+          <span>💡</span>
+          <p>A good prompt includes a role, task, context, constraints, and output format.</p>
+        </div>
+      </div>
+
+      <!-- Right side: Results -->
+      <div class="result-card">
+        <div class="card-heading">
+          <h2>📊 Prompt Analysis</h2>
+          <span class="step">STEP 02</span>
+        </div>
+
+        <div id="resultPlaceholder" class="placeholder">
+          <div class="placeholder-icon">✦</div>
+          <h3>Ready to analyze!</h3>
+          <p>Your prompt analysis will appear here after you click the Check Prompt button.</        </div>
+
+        <div id="resultContent" class="hidden">
+
+          <div class="score-section">
+            <div class="score-circle" id="scoreCircle">
+              <span id="scoreValue">0</span>
+              <small>/ 100</small>
+            </div>
+            <div class="score-info">
+              <span class="score-label">YOUR PROMPT SCORE</span>
+              <h3 id="rating">Needs Improvement</h3>
+              <p id="scoreMessage">Let's make your prompt better!</p>
+            </div>
+          </div>
+
+          <div class="progress-area">
+            <div class="progress-label">
+              <span>Prompt Quality</span>
+              <span id="progressText">0%</span>
+            </div>
+            <div class="progress-track">
+              <div id="progressBar" class="progress-bar"></div>
+            </div>
+          </div>
+
+          <h3 class="components-title">Prompt Components</h3>
+          <div id="componentList" class="component-list"></div>
+
+          <div id="suggestionBox" class="suggestion-box">
+            <h3>🚀 How to improve</h3>
+            <ul id="suggestionList"></ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made for students to master prompt engineering ✦</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
